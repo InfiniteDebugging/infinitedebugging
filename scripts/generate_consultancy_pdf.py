@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#   "pillow==13.0.0",
+#   "reportlab==5.2.0",
+# ]
+# ///
 """Generate the Infinite Debugging consultancy profile PDF.
 
-Requires ReportLab and Pillow:
-    python3 -m pip install reportlab pillow
+Run directly with uv; no local environment or manual installation is needed:
+    uv run scripts/generate_consultancy_pdf.py
 
 The script uses the bundled IBM Plex Sans fonts and the tightly trimmed,
 white-background RGB PNG derived from static/logo.svg.
