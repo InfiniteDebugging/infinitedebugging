@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" sodipodi:docname="logo.svg" inkscape:version="1.3 (vectorviewereditor)" width="490" height="235" viewBox="0 0 1024 1024" style="width:490px;height:235px">
+  <sodipodi:namedview id="namedview1" inkscape:cx="212.29480753500852" inkscape:cy="-38.94638835746799" inkscape:zoom="0.5489274610006987" showguides="true" showpageshadow="true" showborder="true">
+    <inkscape:page x="-555.5744680851063" y="0" width="2135.148936170213" height="1024" style="x:-555.5744680851063px;y:0;width:2135.148936170213px;height:1024px;left:none;right:none;top:none;bottom:none" id="page1"/>
+  </sodipodi:namedview>
+  <defs>
+    <linearGradient id="ring-shading" gradientUnits="userSpaceOnUse" x1="269" y1="512" x2="755" y2="512" style="translate:none;scale:none;rotate:none;transform-origin:none;transform-box:none;left:none;right:none;top:none;bottom:none;translatex:none;translatey:none;scalex:none;scaley:none;skewx:none;skewy:none">
+      <stop offset="0" stop-color="#8c3035" style="stop-color:#8c3035;stop-opacity:1"/>
+      <stop offset="1" stop-color="#8c3035" style="stop-color:#8c3035;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="cross-shading" gradientUnits="userSpaceOnUse" x1="387" y1="512" x2="637" y2="512" style="translate:none;scale:none;rotate:none;transform-origin:none;transform-box:none;left:none;right:none;top:none;bottom:none;translatex:none;translatey:none;scalex:none;scaley:none;skewx:none;skewy:none">
+      <stop offset="0" stop-color="#c52b36" style="stop-color:#c52b36;stop-opacity:1"/>
+      <stop offset="1" stop-color="#c52b36" style="stop-color:#c52b36;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <g id="left-ring" transform="matrix(4.357446808510638,0,0,4.357446808510638,-1713.4103294712095,-1721.1914893617022)" style="transform:matrix(4.357446808510638,0,0,4.357446808510638,-1713.4103294712095,-1721.1914893617022);translate:none;scale:none;rotate:none;transform-origin:none;transform-box:none">
+    <path d="M370 395 L407 440 C400 437 392 435 384 435 C343 435 308 470 308 512 C308 554 343 588 384 588 C392 588 400 587 407 584 L370 629 C312 621 269 572 269 512 C269 452 312 403 370 395 Z" id="node-81e768c3" style="fill:url(#ring-shading);d:M370 395 L407 440 C400 437 392 435 384 435 C343 435 308 470 308 512 C308 554 343 588 384 588 C392 588 400 587 407 584 L370 629 C312 621 269 572 269 512 C269 452 312 403 370 395 Z" sodipodi:nodetypes="ccsssccs" fill="url(#ring-shading)" fill-opacity="1" fill-rule="nonzero"/>
+  </g>
+  <g id="right-ring" transform="matrix(4.357446808510638,0,0,4.357446808510638,-1713.4103294712095,-1721.1914893617022)" style="transform:matrix(4.357446808510638,0,0,4.357446808510638,-1713.4103294712095,-1721.1914893617022);translate:none;scale:none;rotate:none;transform-origin:none;transform-box:none">
+    <path d="M654 395 L617 440 C624 437 632 435 640 435 C681 435 716 470 716 512 C716 554 681 588 640 588 C632 588 624 587 617 584 L654 629 C712 621 755 572 755 512 C755 452 712 403 654 395 Z" id="node-cdbf2d71" style="fill:url(#ring-shading);d:M654 395 L617 440 C624 437 632 435 640 435 C681 435 716 470 716 512 C716 554 681 588 640 588 C632 588 624 587 617 584 L654 629 C712 621 755 572 755 512 C755 452 712 403 654 395 Z" sodipodi:nodetypes="ccsssccs" fill="url(#ring-shading)" fill-opacity="1" fill-rule="nonzero"/>
+  </g>
+  <g id="central-cross" transform="matrix(4.357446808510638,0,0,4.357446808510638,-1713.4103294712095,-1721.1914893617022)" style="transform:matrix(4.357446808510638,0,0,4.357446808510638,-1713.4103294712095,-1721.1914893617022);translate:none;scale:none;rotate:none;transform-origin:none;transform-box:none">
+    <path d="M387 395 C412 395 437 401 456 410 L512 477 L568 410 C587 401 612 395 637 395 L539 512 L637 629 C612 629 587 623 568 614 L512 547 L456 614 C437 623 412 629 387 629 L485 512 Z" id="node-edb17463" style="fill:url(#cross-shading);d:M387 395 C412 395 437 401 456 410 L512 477 L568 410 C587 401 612 395 637 395 L539 512 L637 629 C612 629 587 623 568 614 L512 547 L456 614 C437 623 412 629 387 629 L485 512 Z" sodipodi:nodetypes="cccccccccccc" fill="url(#cross-shading)" fill-opacity="1" fill-rule="nonzero"/>
+  </g>
+  <g id="sparkle" transform="matrix(4.357446808510638,0,0,4.357446808510638,-555.5744680851063,0)" display="none" style="display:none;transform:matrix(4.357446808510638,0,0,4.357446808510638,-555.5744680851063,0);translate:none;scale:none;rotate:none;transform-origin:none;transform-box:none">
+    <path d="M967 944 C971 957 979 965 993 968 C979 972 971 980 967 993 C964 980 956 972 943 968 C956 965 964 957 967 944 Z" id="node-38e6abc9" opacity="0.6" display="none" style="display:none;fill:#ffffff;d:M967 944 C971 957 979 965 993 968 C979 972 971 980 967 993 C964 980 956 972 943 968 C956 965 964 957 967 944 Z" sodipodi:nodetypes="cccc" fill="#ffffff" fill-opacity="1" fill-rule="nonzero"/>
+  </g>
+</svg>
